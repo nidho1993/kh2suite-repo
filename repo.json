@@ -1,21 +1,21 @@
 [
-    {
-        "Author": "Nido",
-        "Name": "KH2Suite",
-        "InternalName": "KH2Suite",
-        "AssemblyVersion": "1.0.0.0",
-        "ApplicableVersion": "any",
-        "RepoUrl": "https://github.com/nidho1993/kh2suite-repo",
-        "Description": "KH2-inspired HUD suite for FFXIV.",
-        "Punchline": "KH2 HUD suite with EN/DE localization and job sprites.",
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "DownloadLinkInstall": "https://github.com/nidho1993/kh2suite-repo/releases/download/v1.0.1/KH2Suite_v1.0.0_Release.zip",
-        "DownloadLinkUpdate": "https://github.com/nidho1993/kh2suite-repo/releases/download/v1.0.1/KH2Suite_v1.0.0_Release.zip",
-        "DownloadLinkTesting": "https://github.com/nidho1993/kh2suite-repo/releases/download/v1.0.1/KH2Suite_v1.0.0_Release.zip",
-        "DownloadCount": 0,
-        "LastUpdate": "1798383971",
-        "IsPrimaryREPO": false,
-        "sha256": "28789609775e670e38bd1e7b30ffc53d9d43b512a1710785a58563329043999c"
-    }
+  {
+    "Author": "Nido",
+    "Name": "KH2Suite",
+    "InternalName": "KH2Suite",
+    "AssemblyVersion": "1.0.2.0",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/nidho1993/kh2suite-repo",
+    "Description": "KH2-inspired HUD suite for FFXIV.",
+    "Punchline": "KH2 HUD suite with EN/DE localization and job sprites.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/nidho1993/kh2suite-repo/releases/download/v1.0.2/KH2Suite_v1.0.2_Release.zip",
+    "DownloadLinkUpdate": "https://github.com/nidho1993/kh2suite-repo/releases/download/v1.0.2/KH2Suite_v1.0.2_Release.zip",
+    "DownloadLinkTesting": "https://github.com/nidho1993/kh2suite-repo/releases/download/v1.0.2/KH2Suite_v1.0.2_Release.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1798572420",
+    "IsPrimaryREPO": false,
+    "sha256": "109e39440352a197adde65c1de7464a885ac2fcb32a00f8f6227d30ee562f629"
+  }
 ]
